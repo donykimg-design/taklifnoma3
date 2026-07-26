@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikoh To'yi Taklifnomasi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Elegant Envelope Intro Scene -->
+    <div id="envelope-scene" class="envelope-scene">
+        <div class="envelope-container" id="envelope">
+            <div class="envelope-back"></div>
+            <div class="envelope-letter">
+                <h1 class="envelope-names">Taklifnoma</h1>
+            </div>
+            <div class="envelope-front"></div>
+            <div class="envelope-flap" id="flap"></div>
+            
+            <div class="envelope-seal" id="openBtn">
+                <!-- Diamond Ring SVG -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="15" r="5"></circle>
+                  <path d="M8 8l2.5-3h3L16 8l-4 4-4-4z"></path>
+                </svg>
+            </div>
+        </div>
+        <p class="tap-text" id="tapText">Ochish uchun uzukni bosing</p>
+    </div>
+
+    <!-- Main Invitation Content -->
+    <div id="main-content" class="main-content hidden">
+        <div class="particles" id="particles"></div>
+        
+        <div class="invitation-card">
+            <h3 class="subtitle">Bizning baxtli kunimizga xush kelibsiz</h3>
+            <h1 class="names">Kuyov <span>&</span> Kelin</h1>
+            
+            <div class="divider">
+                <svg width="250" height="30" viewBox="0 0 250 30">
+                    <path d="M0,15 L100,15 L125,2 L150,15 L250,15" stroke="#e0e0e0" stroke-width="1.5" fill="none"/>
+                    <circle cx="125" cy="15" r="4" fill="#e0e0e0"/>
+                </svg>
+            </div>
+            
+            <p class="text">Hurmatli va aziz mehmon,<br>Sizni farzandlarimizning nikoh to'yi munosabati bilan yoziladigan tantanali dasturxonimizga lutfan taklif qilamiz!</p>
+            
+            <div class="details">
+                <div class="detail-item">
+                    <span class="icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#e0e0e0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                          <line x1="16" y1="2" x2="16" y2="6"></line>
+                          <line x1="8" y1="2" x2="8" y2="6"></line>
+                          <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                    </span>
+                    <div class="detail-text">
+                        <strong>Sana</strong>
+                        <span>1-Avgust, 2026-yil</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <span class="icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#e0e0e0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <circle cx="12" cy="12" r="10"></circle>
+                          <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </span>
+                    <div class="detail-text">
+                        <strong>Vaqt</strong>
+                        <span>18:00 dan boshlab</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <span class="icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#e0e0e0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                          <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                    </span>
+                    <div class="detail-text">
+                        <strong>Manzil</strong>
+                        <span>"Iskandar" to'yxonasi</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="countdown-container">
+                <p class="countdown-title">To'ygacha qoldi:</p>
+                <div class="countdown">
+                    <div class="time-box">
+                        <span id="days">00</span>
+                        <small>Kun</small>
+                    </div>
+                    <div class="time-box">
+                        <span id="hours">00</span>
+                        <small>Soat</small>
+                    </div>
+                    <div class="time-box">
+                        <span id="minutes">00</span>
+                        <small>Daqiqa</small>
+                    </div>
+                    <div class="time-box">
+                        <span id="seconds">00</span>
+                        <small>Soniya</small>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="footer-text">Sizni kutib qolamiz!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
